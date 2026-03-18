@@ -33,6 +33,14 @@ const alunos = [
     nome: "Livia",
     status: "Trancado"
   },
+  {
+    id:6,
+    nome: "lucas",
+    email:"lucas@teste.com",
+    senha:"1234",
+    status:"Ativo"
+    ,
+  }
 ]
 
 

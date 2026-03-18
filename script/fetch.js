@@ -27,5 +27,11 @@
     nome: "Zenith",
     email: "zenith@teste.com",
     senha: "12345"
+  },
+  {
+    nome: "lucas",
+    email:"lucas@teste.com",
+    senha:"1234"
+    ,
   }
 ]

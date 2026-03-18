@@ -23,6 +23,14 @@ let usuarios = [
     email: "yasmin@teste.com",
     senha: "123"
   },
+  {
+    id:5,
+    nome: "lucas",
+    email:"lucas@teste.com",
+    senha:"1234"
+    ,
+  }
+
 ]
 
 function login () {
